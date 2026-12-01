@@ -323,582 +323,582 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@liff/activity@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/activity/-/activity-2.31.2.tgz#c35ac9a799e47251bc26ebf80a2ed54c0adf9a3a"
-  integrity sha512-31pRi2zrNa1hV6voXKqEqm10fZFd/tcck605dt80Ulea1rhdDio7zRDs0TaEO0yNEs+6Gl2ppx+BOV5I6Jv8wg==
+"@liff/activity@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/activity/-/activity-2.32.0.tgz#ec162800c02364302e5d6157761a6f40599e0bfe"
+  integrity sha512-LbnPUi9oq+kz///E+I6qfIntV8Xf6+dnzZ8GxG0BW68u0SK4ZWAuKDdOCHBXzDa+Yj9pK3KzBpmQFsFK5k2xUw==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/add-to-home-screen@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/add-to-home-screen/-/add-to-home-screen-2.31.2.tgz#8ace78547579289eb1a95cce3a8642fad67402c6"
-  integrity sha512-UsSNO5enVNczk8JI/DkvBCo+SpPz3g2wdfS7T9QIXx84O3XQgMJgku7X8VUx6QNk4Y9LXKfo74smhCVcHI/DfQ==
+"@liff/add-to-home-screen@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/add-to-home-screen/-/add-to-home-screen-2.32.0.tgz#66fc512fb386ed89212bfe86aeb6847933a48165"
+  integrity sha512-f5MsJlp3TTK+rHsmM0R751awROts27Ptj7E7EiOkVGu5sAceyoI1CV7pmABJdNiD9qwYTmJGkpeQ2UrrZ/W6VA==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/open-window" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/open-window" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/analytics@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/analytics/-/analytics-2.31.2.tgz#82e1ef207578cab4b31b35b1580893e5358291ce"
-  integrity sha512-funcqmAEDHkU7in9DxX/opVnm8Q7UhYuoKA3KN7YrXyk8UYrlLZaErJhuxTR63LaN3vBPfJmoP4PQaaqlXRvVw==
+"@liff/analytics@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/analytics/-/analytics-2.32.0.tgz#dd986a28655b8cc0f78655abd862c47e304d2e87"
+  integrity sha512-qJtzSuo9q6C7Fh2G0Tkp3q8YW3/YKwxpg3Lw8Keep04X6e/EoltB0Ufo5WJV/8r3N3Hjl7xeWI+khGvLCHzdKA==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/core" "2.31.2"
-    "@liff/get-profile" "2.31.2"
-    "@liff/get-version" "2.31.2"
-    "@liff/is-logged-in" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/core" "2.32.0"
+    "@liff/get-profile" "2.32.0"
+    "@liff/get-version" "2.32.0"
+    "@liff/is-logged-in" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/calendar@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/calendar/-/calendar-2.31.2.tgz#43245aa1788c5c31482c2924c7e94ce587d9d470"
-  integrity sha512-i/8HxJeQPVMOZ2h5zCsqNDgY+VyaqqSy2dnbeTfeOeWM9d86YQ62+YNISciYX52Ur4AJnCgBcARMx0u32Dv8+w==
+"@liff/calendar@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/calendar/-/calendar-2.32.0.tgz#f8c8b41427c83331c4c930d6b0274d1a84c4d72f"
+  integrity sha512-W1ukNTYPM7+SpVFVpvS/jcbBL7CSZlBeZya405qp0VwRuskfEqlpogd+2Rw89WfYpVAsroQNPAyUFyJrDWcv+A==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/check-availability@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/check-availability/-/check-availability-2.31.2.tgz#65e56cc691ed6e73ca903ac62bb356d444bbc451"
-  integrity sha512-KC7mdr9cALh9wlptBYkyyYzItA9pRAL6U+5Ot4AV7C2U9V+DtoSrn/2a7xcS/j0qiKCmOtNQ7QNlbYJfCIHfjw==
+"@liff/check-availability@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/check-availability/-/check-availability-2.32.0.tgz#b2e1b68f3ae53f96283977b34130954790c8ae8f"
+  integrity sha512-/krGe/ItSVvkixVJcwB1r5OH2HKmtxxixaGNRoLtbCPk01VcDJexIrnyC559IDnImZv/pwu/dNZspaKjcMcK4w==
   dependencies:
-    "@liff/get-version" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/get-version" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/close-window@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/close-window/-/close-window-2.31.2.tgz#96e266f5e6f19f24a0ce7471f59ec37faef86f3f"
-  integrity sha512-fG0/4w7Q4PLCQzzb04zf+FepPxHbYGfn/W0XWSzQYjL6OH+4PK9ooYI8QUbPsiblymNhpcsuF/nU+XX1x3gH5w==
+"@liff/close-window@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/close-window/-/close-window-2.32.0.tgz#801afcc24963eddd5178f9ccbdddc9d61c163c4e"
+  integrity sha512-xeoAxNEAPHsEyPN50aYnKoKUkGgU8t1ixr5QOCqcTsaQvwtj7x8PiCSGKlGAUY+bJGSi4EV4CTPvxdNXisxnhQ==
   dependencies:
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/consts@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/consts/-/consts-2.31.2.tgz#951af427bc8ef59faf67f899d9f2741bf4cd14bd"
-  integrity sha512-dS2vOT6BE4dANnlOJN1yxqyHrT7Pi4Msey769P6yNFYniMs7oiK+nfkZcOnVctXeYpkQGy5/eN2XZVH+8ZkJUw==
+"@liff/consts@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/consts/-/consts-2.32.0.tgz#d9e29807ebfeb5539ede8105cfa0461f700bed6b"
+  integrity sha512-ldGaFbjjAIg0BxvEmyDFRVCMVE1PAlfUGypIhsn0OzDpd1gPvHMjQ8v/SaZuRU+AQqx3LcqT+nWVTbU6MBUXfQ==
 
-"@liff/core@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/core/-/core-2.31.2.tgz#aeff8f0ae8af73a1bf5ee7b54c02e4e9484ef3c6"
-  integrity sha512-03H5SZBwV8wqfDV8a3aOeZU89sUBRbeJG9WuHtIYheiAF8+y5NYJUyS67Q43pFfYIDzy3b070NGHizi3/8kbfw==
+"@liff/core@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/core/-/core-2.32.0.tgz#360e6f562bc7ed2a0e9b6e6c70e22c51a6d89dbb"
+  integrity sha512-BCFN3s1YUP75HShPJFgG1847otBVr90G7NbJtr+Hzx6sJjg6CwiMkO1XP6arcK7q2dLxqqO68kaAc2Kq3Nsv/w==
   dependencies:
-    "@liff/get-version" "2.31.2"
-    "@liff/init" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/ready" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
+    "@liff/get-version" "2.32.0"
+    "@liff/init" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/ready" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
 
-"@liff/create-shortcut-on-home-screen@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/create-shortcut-on-home-screen/-/create-shortcut-on-home-screen-2.31.2.tgz#a1146176a2bdc3092e0170e86f9290130b46e1ad"
-  integrity sha512-uOnyAqvsIZhfBrFOAXRWdmjBzpANcQOOrY7A9xaKatO13sM2T9ATVl257RKrwbE+b80JgB2DUxZvxhiBOo+G5w==
+"@liff/create-shortcut-on-home-screen@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/create-shortcut-on-home-screen/-/create-shortcut-on-home-screen-2.32.0.tgz#326d8265c95520ba2e3896a61bdda547c3301ba7"
+  integrity sha512-dapBKeNduB3orGkDx/OiHt+yQPa+vICQCREUvZQZatyGafonkDKmnS05So4FEohM8JTGQ44TYVNJHI7St4swvQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/open-window" "2.31.2"
-    "@liff/permanent-link" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/open-window" "2.32.0"
+    "@liff/permanent-link" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/extensions@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/extensions/-/extensions-2.31.2.tgz#4222c09e87d87c85417f745c5a0bfc9b7c826a91"
-  integrity sha512-InaEJMCnKWfD1MT8LyTRg3rShrrpAMbSpGXVRBXq/gLzRhW84pk7nHAG0x7Q944UPJyziSZBz6HQrIFkTqtF6g==
+"@liff/extensions@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/extensions/-/extensions-2.32.0.tgz#7ff850cfd0ad572ccb06ea991e8b5921c5add8c6"
+  integrity sha512-RvaMA5EzMA3bkrtFkbXMLJa/CbqhI3B2CmgkhsjqlCfeZWy1z32pARsfz7Nn+k6rDuhKTNgSbVS3ZgqXvR+eRQ==
   dependencies:
-    "@liff/add-to-home-screen" "2.31.2"
-    "@liff/check-availability" "2.31.2"
-    "@liff/consts" "2.31.2"
-    "@liff/get-advertising-id" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/scan-code" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/add-to-home-screen" "2.32.0"
+    "@liff/check-availability" "2.32.0"
+    "@liff/consts" "2.32.0"
+    "@liff/get-advertising-id" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/scan-code" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/get-advertising-id@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-advertising-id/-/get-advertising-id-2.31.2.tgz#13ae64073ce09b189fa131fad43d3500e18c52d7"
-  integrity sha512-xezWGdQyaYGMN2GPTdh+GS0fOPRMwVAnwBo5GlTsdvsW2qdLJl0FSB1SToNryTxKet3JKW9Q2yL7IagDr3ng1w==
+"@liff/get-advertising-id@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-advertising-id/-/get-advertising-id-2.32.0.tgz#7255834931661ee3f10c87b7938b5620f029c530"
+  integrity sha512-rYJTpDjU6nOy6QtAZcwlgF7V/TaCbKdodN8epEBjUj0tyvEVH8KjvSvfSrqRHQA50YOaATJnFJzcHeUPiEv89A==
   dependencies:
-    "@liff/types" "2.31.2"
+    "@liff/types" "2.32.0"
 
-"@liff/get-app-language@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-app-language/-/get-app-language-2.31.2.tgz#0280dcbe32c5e2fd194a8f1ff6448f0a7962fa98"
-  integrity sha512-Cbszg8H6U7SmVAmw8FKC/0xR3gAOdK4hZgyZDSQhhMP49fAVq02rmTW6imL2bWMHwvKMkJK/Qn66MWQvOVRyAA==
+"@liff/get-app-language@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-app-language/-/get-app-language-2.32.0.tgz#93b160af12a5f9cb47679813be9c9c446877334f"
+  integrity sha512-UefgYcHq5aHIghQJ5pe7cjqlOoA72MaTL8FEMoJW6DBKcOGmwuh+BxnL1Amvs8nwsDA/xcBQ3pZ4ggTgCTBeIA==
   dependencies:
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/get-friendship@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-friendship/-/get-friendship-2.31.2.tgz#39e65f4ba106db83fc6600d56be372bc5a00855b"
-  integrity sha512-dJP7l041TLbkc/RsYtRHYBCHLR/zSCRn7Uo2zlbIvQ3fn51TUozGdVnYU3cUBVdkaGR+SO93FIMpCBa3ezXC2g==
+"@liff/get-friendship@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-friendship/-/get-friendship-2.32.0.tgz#263868bbad6620d6e54f955f75bf51f35f752234"
+  integrity sha512-MFfqlKqOIl62CULix8fG+HshaGkD2UulJpM/iDFg8H/oCVzORpFBr6N1px3kera850d7vnKXlUbAqFCWt2xwVw==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/permission" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/permission" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/get-language@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-language/-/get-language-2.31.2.tgz#9dded0c37c5faff6305a4c9d2b32343fea3f87d7"
-  integrity sha512-CdRSlfO053eunUiExSvnrlllty8ngiJEc1j4AcRNc+UZnOVZiGeKb6/VCSYhoshf1UUAL5klCHOp9H6EfxLmaQ==
+"@liff/get-language@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-language/-/get-language-2.32.0.tgz#c309cb9861d0817ef7c991fce4447e6c087d6210"
+  integrity sha512-NPF8leVHiunS8WQDGzeI7w/KHtuyP1K6ZaLZKYsbcQN8rY3SURILacbkNxGTeN8uSne3CaHvH/UF9JqdXkeyqg==
   dependencies:
-    "@liff/use" "2.31.2"
+    "@liff/use" "2.32.0"
 
-"@liff/get-line-version@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-line-version/-/get-line-version-2.31.2.tgz#882108efb6a6d990d3674cd7cadcf8dc0f830ddb"
-  integrity sha512-rhC91mfE7WZ5P7iPx1GMqdj0t3eKm50p23FytVfB9sLIIUX5ikykJjlNsfs/GGpwJ5IAMJJZXh1rB44o7RN7BA==
+"@liff/get-line-version@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-line-version/-/get-line-version-2.32.0.tgz#c9c9f236dac8edf3df8f492eef732b1a24b53948"
+  integrity sha512-7dnwaRKmxFDzsNldrvioN8pMs7hG1uy9z6MAqj+2B/y2V1uN7ahic3ewAW0xCAQjmp2KiD2CMawg3ePYDKFwrQ==
   dependencies:
-    "@liff/use" "2.31.2"
+    "@liff/use" "2.32.0"
 
-"@liff/get-origins@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-origins/-/get-origins-2.31.2.tgz#620ad94c4b1d7a77e484bd1685616bfef3477fd4"
-  integrity sha512-BERkqxJBs/a/bPN1bSYD+iDJt93UXHS7qACvsnG5tHuzHM9K54+SWxKxBqGmU1bTGaYHm0A9paewmSZd1UfeSA==
+"@liff/get-origins@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-origins/-/get-origins-2.32.0.tgz#0701ad6881bdea5beb206b1e26510d7a34f3c3b2"
+  integrity sha512-OqcX8kDjd2KQQJltmb1OK4w36yqO8PcNQOrsqRlkFIr9jyk7B6b5jt4XEYq4V6u3WeKN6VihF/Mfys3WLyAKqg==
   dependencies:
-    "@liff/use" "2.31.2"
+    "@liff/use" "2.32.0"
 
-"@liff/get-os@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-os/-/get-os-2.31.2.tgz#3d48e6a5cf9d083de0cefdaee9dc418cbaed94dd"
-  integrity sha512-d297bzDo99b/bPK7uEkvvKJrFjLlnTlBcqQgiXD7j1YhFNqQAtupQOcjm60ftPXVs9zN9xa0giZBkdxUjhinJw==
+"@liff/get-os@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-os/-/get-os-2.32.0.tgz#ec1c6929ec016a11b5f08ba7df77ff3d64de191d"
+  integrity sha512-W+G6493U4cphODghylNNNZ29pqHWkRBU8Lo8wksVJVH1qRaMRD5cqsNUIYmGi+ScECD5JaOJ7q/5/Fl4vP/5Uw==
   dependencies:
-    "@liff/use" "2.31.2"
+    "@liff/use" "2.32.0"
 
-"@liff/get-profile@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-profile/-/get-profile-2.31.2.tgz#920f0cecf96e8ede7eae2db13ed665c45771ff7f"
-  integrity sha512-nqs71TbxQKn1Uo1upRsT4aaX/3K/EL7UG8YCVKAx0WefEMuN/+jm0RTIcfszWL+JDOGAUTJoz1bDzJtaMTv+mQ==
+"@liff/get-profile@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-profile/-/get-profile-2.32.0.tgz#86ecab0322e1efff66e4e50c7b99170078c2563a"
+  integrity sha512-o7pa+cIlPWW3DBb79H4Fvno5uzdTgXnjK/YIfKIhPzeB07aHmx/LvIs4zOxY5alQAqH3RLAs1XHepOhMrSnr/w==
   dependencies:
-    "@liff/permission" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/use" "2.31.2"
+    "@liff/permission" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/use" "2.32.0"
 
-"@liff/get-version@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/get-version/-/get-version-2.31.2.tgz#904d69d1afb57d901fbccc5971f9a820e7508d96"
-  integrity sha512-fF7/EjmxXrQH8agUHfSRstDBPM5hpq1Palt11wDeWkRoK2053Cs94ftIdbGfRjn/durKmVG2KL/ei+xoRgB+0Q==
+"@liff/get-version@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/get-version/-/get-version-2.32.0.tgz#1f5d96c1eb5ec075de8f3c09aed39b9c48b42ad0"
+  integrity sha512-CHX0mHey+uAb9B8G75+vhZz51Y/xt9xbOjY2oPg+D95NHIueEco4oK4f/MKLibJ5rBQnmti2O1OsUltZChRh7w==
   dependencies:
-    "@liff/use" "2.31.2"
+    "@liff/use" "2.32.0"
 
-"@liff/hooks@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/hooks/-/hooks-2.31.2.tgz#388674c030084c56ab1cbc150778f52b5b01fb17"
-  integrity sha512-Y/zyoaeALRWLxh+1JVXCBMfcfg17Ay0l82dWvbxdmtVzL5H4xU0UOTwhy6iXXsSdktzBQtEwIwyWZ4DfHRB57Q==
+"@liff/hooks@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/hooks/-/hooks-2.32.0.tgz#29f40cdd4e8abd86cae2190059375a3c10ff6cd8"
+  integrity sha512-5RTPW5Tt9GTu2LmLRhlHHtztwMjR8pkwWogTaaS52v+tv1hOZugX74rREFcjRF2MPR4C0E2oHTeUVc50J8YSsw==
 
-"@liff/i18n@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/i18n/-/i18n-2.31.2.tgz#0040436832fcb02cfacefdd4ae0a763a0cb876bf"
-  integrity sha512-nKG7YcN9miFwoTdHAM+nd4nAultuDaZ5w717ysKDOTY33PcG5NgTI+2szS//0bVTbFx0mYpC4jXObewT/EYb9w==
+"@liff/i18n@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/i18n/-/i18n-2.32.0.tgz#e7e5daf73137354828b7e7e2422cd1247337544f"
+  integrity sha512-QdyXozGUlZSVvsM6uF6tszhh/9AYA+UuaEHitvgY0DxKbepIZ4rpPxp7agg8p1PV5YiMF46v7/79TXTBIeg+fg==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/iap@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/iap/-/iap-2.31.2.tgz#7d45d17e6b66b642444fdaa6f9f3957590267c61"
-  integrity sha512-zuw7ClKaOXfGHsMNrPMADmE8obG2xW6IU6OBDALwje9Z4xLvi8UfD/thWo3vx3+r7qKZEeIzgiW3vcQBK7K+tQ==
+"@liff/iap@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/iap/-/iap-2.32.0.tgz#13ec2e6cd99bcdbdbe1c1a3951d0d67f0ea238ab"
+  integrity sha512-EKvIf8fqbVUBZjtTxZ1E5Nat8vR+0vzTgcRLNl5EK3oUrWW2HRoLhsv0Vt7GXOszcNHyOZCptFax9WP9CXdfRA==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/init@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/init/-/init-2.31.2.tgz#b1d5ecf3342e65ceedae708d905c0e4e5b3d5362"
-  integrity sha512-Me12Sm+F8K+iokIXL1JsvJTZNRYLRpfY/KvYViZVHrKfV5eAhi9NIecYoFW/mvdoXNfeqU4h/B4S5ocIBYMVsA==
+"@liff/init@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/init/-/init-2.32.0.tgz#f97d6a5f0c1e9fb987a81fe9dac3039368d87b13"
+  integrity sha512-Y4XDk+SnZ7RfES4Iu9CKlFRBFj4Zc73S8lgu0gO4b9zFSC0ay37SE7dtbmtdVPJIjb9SVeczOkwkS1lVrBsJKA==
   dependencies:
-    "@liff/check-availability" "2.31.2"
-    "@liff/close-window" "2.31.2"
-    "@liff/consts" "2.31.2"
-    "@liff/extensions" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/hooks" "2.31.2"
-    "@liff/i18n" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-logged-in" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/login" "2.31.2"
-    "@liff/logout" "2.31.2"
-    "@liff/message-bus" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/permanent-link" "2.31.2"
-    "@liff/ready" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
-    "@liff/verify-id-token" "2.31.2"
+    "@liff/check-availability" "2.32.0"
+    "@liff/close-window" "2.32.0"
+    "@liff/consts" "2.32.0"
+    "@liff/extensions" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/hooks" "2.32.0"
+    "@liff/i18n" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-logged-in" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/login" "2.32.0"
+    "@liff/logout" "2.32.0"
+    "@liff/message-bus" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/permanent-link" "2.32.0"
+    "@liff/ready" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
+    "@liff/verify-id-token" "2.32.0"
 
-"@liff/is-api-available@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/is-api-available/-/is-api-available-2.31.2.tgz#f9198135c84ed42dedabd2296224dac0fe7e68d0"
-  integrity sha512-bjTt6kLv6dNKE0BZcYwQWFpiWHfsDNn4Rp/lG+LU5rc1mM05V46E7XCMMxAvpB5iQbWd58nhKvvVT9SP+77YtA==
+"@liff/is-api-available@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/is-api-available/-/is-api-available-2.32.0.tgz#373f22248019a8448647bb30ca74b79376c23154"
+  integrity sha512-lQbMhs+0ykYxGnE0qYAKgntfXx9PJTEX0mI5wzqS3j8VBVySHx3rQTwUK5PZmpu/p02jqMeePNoH+iJ+mxNmew==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-logged-in" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-logged-in" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/is-in-client@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/is-in-client/-/is-in-client-2.31.2.tgz#7d2a93e9b57e9688eff65ac0c786dd764b5f1236"
-  integrity sha512-qOMSFIIHNsJzZGJ1awhrM0RT3BniqATqreptqZ1oXNqfjfAbb6as9vcZEKtuY7MW6L6AShaPLKQrvPpaXNKNYQ==
+"@liff/is-in-client@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/is-in-client/-/is-in-client-2.32.0.tgz#ecd637d58d52aed80cd31dcc04f61d75aaaf41dd"
+  integrity sha512-PKd7ZWFSmKSPgGjf1WOJqJKuNeftigyrIyPYC3Q/oFg1NLS439dYXrS10/9xt4vx79n3nVCMYvGHshs/qb3tPQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/is-logged-in@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/is-logged-in/-/is-logged-in-2.31.2.tgz#6e10e3d2bba48b15a04e9176209ec2cc66dee533"
-  integrity sha512-92lq9VfdZLCdgenM1LaBftCXaQCEp5fH94GkONN99Ztc6t1u0bWXKpZxQZIHoZdN3CebHLgSpVYSRMKsJezWqQ==
+"@liff/is-logged-in@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/is-logged-in/-/is-logged-in-2.32.0.tgz#38bd5e448b489ca6eb4c86c3e1a7b38d5cf80c68"
+  integrity sha512-Ly13yJG1EZ0gkcccRGUz/1UjCajVFtae4mYJqSXgChTRzkXTDkRTzS8+KwpQcF0B0Y9QBxixkO3D5iTKuMgOkQ==
   dependencies:
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
 
-"@liff/is-sub-window@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/is-sub-window/-/is-sub-window-2.31.2.tgz#298b3f298647c42748d7dcd68969b43100595a86"
-  integrity sha512-4JIcKTcXzrbE3E8GOigQ/n7VcuIXtY7R79LDLZ4nA/NAYrP5FOorpfqe8nyKt7Rt3R75auKt52kHTlFWOBHO3w==
+"@liff/is-sub-window@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/is-sub-window/-/is-sub-window-2.32.0.tgz#79699dc23cedf30cf638167585f1fde6fdb48cf8"
+  integrity sha512-jlNnqMyHp5czhY8MaiejCSmKyiaG3IFUWIfWVApTCF/ytD6oOR/YH0fppK7JpJFCHfc02yuWyQUsRqu/+lHw/w==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/liff-types@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/liff-types/-/liff-types-2.31.2.tgz#ab38f5eb82916aae54cbd75a88799f165b309690"
-  integrity sha512-hJ0i0SQLtNY2Sgk+XXlkhL2uqth+kHkZiZ9+CtdUoEySD3jxHNd147wYoW6XbD792qZmadadYZXr99odWt+suQ==
+"@liff/liff-types@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/liff-types/-/liff-types-2.32.0.tgz#a2c1f6db635958f87eefe825f9720ff1410ea699"
+  integrity sha512-jcAkRmGwlxx7hSMF+zFJYYg3p/J3e30AhKKdqz8cmrJf1hwMDUuYeG/B7BDiNKaOMJe3jbM/tkjhP1hQV71uJg==
   dependencies:
-    "@liff/activity" "2.31.2"
-    "@liff/analytics" "2.31.2"
-    "@liff/calendar" "2.31.2"
-    "@liff/close-window" "2.31.2"
-    "@liff/create-shortcut-on-home-screen" "2.31.2"
-    "@liff/get-app-language" "2.31.2"
-    "@liff/get-friendship" "2.31.2"
-    "@liff/get-language" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-origins" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/get-profile" "2.31.2"
-    "@liff/get-version" "2.31.2"
-    "@liff/i18n" "2.31.2"
-    "@liff/iap" "2.31.2"
-    "@liff/init" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-logged-in" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/login" "2.31.2"
-    "@liff/logout" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/open-window" "2.31.2"
-    "@liff/permanent-link" "2.31.2"
-    "@liff/permission" "2.31.2"
-    "@liff/ready" "2.31.2"
-    "@liff/request-friendship" "2.31.2"
-    "@liff/scan-code-v2" "2.31.2"
-    "@liff/send-messages" "2.31.2"
-    "@liff/share-target-picker" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/use" "2.31.2"
+    "@liff/activity" "2.32.0"
+    "@liff/analytics" "2.32.0"
+    "@liff/calendar" "2.32.0"
+    "@liff/close-window" "2.32.0"
+    "@liff/create-shortcut-on-home-screen" "2.32.0"
+    "@liff/get-app-language" "2.32.0"
+    "@liff/get-friendship" "2.32.0"
+    "@liff/get-language" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-origins" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/get-profile" "2.32.0"
+    "@liff/get-version" "2.32.0"
+    "@liff/i18n" "2.32.0"
+    "@liff/iap" "2.32.0"
+    "@liff/init" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-logged-in" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/login" "2.32.0"
+    "@liff/logout" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/open-window" "2.32.0"
+    "@liff/permanent-link" "2.32.0"
+    "@liff/permission" "2.32.0"
+    "@liff/ready" "2.32.0"
+    "@liff/request-friendship" "2.32.0"
+    "@liff/scan-code-v2" "2.32.0"
+    "@liff/send-messages" "2.32.0"
+    "@liff/share-target-picker" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/use" "2.32.0"
 
-"@liff/logger@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/logger/-/logger-2.31.2.tgz#7e89423bd99e4e76467057bad7ecaa2568f01427"
-  integrity sha512-iG+KLXAWrvfzqjkiwzvglrmUuOud5HvdVIivNfsViFgEDncwfA3suq1y+DHhPlGze1Uvp3K31D0SEVArsNAr+g==
+"@liff/logger@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/logger/-/logger-2.32.0.tgz#68b28b9eee7903ab69968f29ceb74362b3222308"
+  integrity sha512-yludChRxSTvOAkBwjEfKPsIWKwh72g8V5wxADd5EmvY5+8eMB/RSoxXEU8+I8pUVQqyqJQiFQqXlbdgUwbyYPw==
 
-"@liff/login@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/login/-/login-2.31.2.tgz#49c31dbb817850a26b73308c8ff2da1fba6ccb9d"
-  integrity sha512-+b6WjDqCuNxbc3j2WxT20lJ6kUSzzJ7lLyGdYCEwrm27d0Auy8Ej9kfPT6I2SP9fG3/xHN/OVTahDAQMhQ/KXw==
+"@liff/login@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/login/-/login-2.32.0.tgz#fa793002efdc5af219e220d5f64938a5c52d5590"
+  integrity sha512-9G6DiexFHwUlwznqZkRkBlkJQ452RA9/e08XjND9UvU1ceGL8Q4vflwI+dhRr1qQ5RBx1YVXUks/0qJEbQ936Q==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/get-version" "2.31.2"
-    "@liff/hooks" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/get-version" "2.32.0"
+    "@liff/hooks" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
     tiny-sha256 "^1.0.2"
 
-"@liff/logout@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/logout/-/logout-2.31.2.tgz#264be5698d3155bd5b76387b74013f39e382214b"
-  integrity sha512-Ez3FOYZNsFlfGDpgtyZ2rUikHueuZqCIsuBVwQmdNd2k68OJkJa5y3Bj3nTD+CSHhMPoAGhnuw0FJ/bSd3xqLw==
+"@liff/logout@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/logout/-/logout-2.32.0.tgz#7142e2c442711faeccab1804c3bfa02c4090335a"
+  integrity sha512-PZzWu8axI/WVqsjJv4+fC7hJ/kVFrq6vnE+OSMTvg8w7ddlKWg8vicGo/Ry2qWZCzECIxCEQ0PYpiEt5CMPnUQ==
   dependencies:
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
 
-"@liff/message-bus@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/message-bus/-/message-bus-2.31.2.tgz#2e95f7586fd92c67d2fcdf8060d1c5b39154da30"
-  integrity sha512-xMazPRqdHgCehQNEHRuybGn8Tl4kWlw1amIwysTQxMpoCPOglSXcpYKYYGnfzfMbfDE8KQkhkBmxXRVtIfW0WQ==
+"@liff/message-bus@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/message-bus/-/message-bus-2.32.0.tgz#9ac69ee2442642e6ed3ce0cb5fcd8363f6b0f7d4"
+  integrity sha512-5auVx8AOLLbzl4sBhDiFxV5mh4ou66GyGASRKoDBWHhZq9zYWIClNDZp27o+oIyW3TOMCUIuJZxiTCBQ5k7FTA==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/native-bridge@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/native-bridge/-/native-bridge-2.31.2.tgz#8cc4fe4ecd8868f64ce02e13dc39bd98f85bf1fe"
-  integrity sha512-Qlj12rTOaF7PaOeHgDJIJISBhMyBgUsRrNkHGjmVgoGnkFv6npAMoDJgzdIPzBfGF6VzdK2AZHSLvhHLuo4dEw==
+"@liff/native-bridge@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/native-bridge/-/native-bridge-2.32.0.tgz#08760777876b652f34474b7896769abca82f79cc"
+  integrity sha512-ZCeM3ZhFq10EOtdB1a3G3inTUZXYd6aBMVgp7djpn7stzHD0pZisDo6B9FmZLfnkI3gSl+aYk8SxK7qBG6mhZw==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/open-window@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/open-window/-/open-window-2.31.2.tgz#287d3acfa75d8d79d0c91d042637d1c03e93d2db"
-  integrity sha512-e4+LGNgNomlfOuDTYjvzjWifDBqr8qBc3xlFzKXVaFaKmJ2+1VKVzyWbsp1XlCD1cKCDJLArX1GK541knoZ0gA==
+"@liff/open-window@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/open-window/-/open-window-2.32.0.tgz#24094b66f6f3f99792b976853178d9bf04f44431"
+  integrity sha512-89yfjNp+8V5a/HS8GkHDI9CXI898GSQZUqQRZT5jyp94Mh6Bp0+qUR7RTzRG+zB3WLVbKp20LuhTbifH3oy8Zw==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/permanent-link@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/permanent-link/-/permanent-link-2.31.2.tgz#ca516cb1a8105052d209bf72af229206cbcc0bf4"
-  integrity sha512-vTNzMg64N7RzLWlUhxEDwLe5LGOe0DK8iYVUzi56V5Z3RvvqTdS5OdXFu/Tezks3diPnOoxCHzYbJxQgSeq1dA==
+"@liff/permanent-link@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/permanent-link/-/permanent-link-2.32.0.tgz#737754ab0be664ecd00fc51d7347ebac077147ad"
+  integrity sha512-XBVZwNVYxT9mYbP1yM0oGlu1cmTGfg3o9sCL7Xzswy8cmftkVwkJvEqp+hOht0HuIuaDiC+NTq27Fz/V/eCY4Q==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/permission@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/permission/-/permission-2.31.2.tgz#e2da4dcf6e551e953d2ff4d10fd2ee764af4ffbf"
-  integrity sha512-ybu5WS1sYMo1LSEfIxNSQMYKAyCrjbsbjiOcYJffzUUlwiyG2+FSk9WfKd3dtU4gJM1LO/kOb7/u5mTIZZDc1Q==
+"@liff/permission@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/permission/-/permission-2.32.0.tgz#0872200665d45ddd5194b41ea706c9ce93941be7"
+  integrity sha512-4uUutvcHTo+esIyonHDVcBURCX2vy24dQtXKmgwkj8xTmLE720RqHxT2brHFjpmbxuMrFMisym2MD7b1WQJwwQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
-    "@liff/verify-id-token" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
+    "@liff/verify-id-token" "2.32.0"
 
-"@liff/ready@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/ready/-/ready-2.31.2.tgz#80c5329da380a4e703c6f596027223d17dacd477"
-  integrity sha512-ODhg0l1GgyZEodG5uEwDB/r2/UcFV7kLq2x+kzfR6kU9msEEVBcngerlPXCYxXndqUln76vi6lWr+GrPnH3P9Q==
+"@liff/ready@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/ready/-/ready-2.32.0.tgz#4377d423355fd67c5954e36e739e74a5f80b521c"
+  integrity sha512-Lxnbj2nJXZk3y3jMFgBFtx4xIRCuZ1IZZIoOEg2zUIGqDm0M1vfDJ8Ovgaf1KpscfAMyTCI4GGnkMAv1/OdQyQ==
 
-"@liff/request-friendship@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/request-friendship/-/request-friendship-2.31.2.tgz#4355a1f92d9b5fbc3e6f812d38fb153cca20d8e8"
-  integrity sha512-a0OQ+POU4FsN4ZiMaeaLKdkUG4RZpGFFdrtuLvwo3NN1xPXTJB4Iy9+HTZ/Z+nY1ois+phTnasbFFie2xSNx6g==
+"@liff/request-friendship@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/request-friendship/-/request-friendship-2.32.0.tgz#db1882ccaadf5d4e4a164109195d39142db9383e"
+  integrity sha512-pvSPI7No+oc8RZ/G7MEh3Q1U/mW0vM0FPwx8d5y5uEfmveMbc3UrLf3DvqohlCwmE+VyXykR/nFrKYkweT6vkQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/scan-code-v2@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/scan-code-v2/-/scan-code-v2-2.31.2.tgz#27f2be35debcd22c9b665617a3071f7f017866af"
-  integrity sha512-rMaEWi8pcCdpaXYOhJV8Tg1kj4DSzL+CXuqsJWbirTeMeIequ/pYJERFc8lqOpN+Qm2lWHwALSHNyb9InxY09w==
+"@liff/scan-code-v2@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/scan-code-v2/-/scan-code-v2-2.32.0.tgz#d6305548db626ae71052c651e31355aa9f1a6eb5"
+  integrity sha512-OtNcvYDayrrnGOdxRY6nk2WTSlN3k89vThe3/5uKynqZBrJkKB2BkspOMd9iyjPzZCXjp8/O+fZMU8pPJjAFxQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/scan-code@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/scan-code/-/scan-code-2.31.2.tgz#7566048d740c401dd2677bc02c4c732451a5a491"
-  integrity sha512-kBGInBMs4yiSHiSsC5z9TG6VHkQDQytzbCM66u6rhB0XJng8rGR2EoloG0rRS2TxKMsMuF7dU5Hl35HmeH+8/g==
+"@liff/scan-code@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/scan-code/-/scan-code-2.32.0.tgz#a0bcb33f03f7ba291ebf2ff4c6fc4a3dc6d5d309"
+  integrity sha512-WKAKOfwgBiJFzHe2KO/7+FbN5NcrAUVzr8ZqvdFNmR29He7z9kHULS36TPpdg9gWZvkqhsRMXWrnu/8UBuNewg==
   dependencies:
-    "@liff/types" "2.31.2"
+    "@liff/types" "2.32.0"
 
-"@liff/send-messages@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/send-messages/-/send-messages-2.31.2.tgz#a7f8c5eaf9347b6195a78e9257b0e2bfda3fa20a"
-  integrity sha512-ng/q2E5zkWQ8SQudvlSBDUlzpF7Y5tQ80GqEzQyWyclR15ViJZ2T9A76mVv5lVICzBKfPk8UGMf0uYt73Og11A==
+"@liff/send-messages@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/send-messages/-/send-messages-2.32.0.tgz#1ca6a320e6f51dac0f1fa4a04af0f58c78bcfd31"
+  integrity sha512-Jzm7JyqnLJcQSuUAUif0ypaTkVKRdT7/tINk4SPMmmZQbt6C2TS4kpmUD1tlT1RRcgtRD2tL45gSlu3fRyBoAQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/permission" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/permission" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
     "@line/bot-sdk" "^10.0.0"
 
-"@liff/server-api@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/server-api/-/server-api-2.31.2.tgz#f59c050548f1266949540f7c8bd80dbcb3c2925b"
-  integrity sha512-8vX/2fJOxaZlj09seg3F5uiBlgQCV/sZ70Tl38c4LGrI+oUPGBpp76vEEvG6MjnAI2M86lsqPHOb79+a4HaeEA==
+"@liff/server-api@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/server-api/-/server-api-2.32.0.tgz#bd6a599fed8bbc31a012c3ac437b769748bd77d2"
+  integrity sha512-9dx1gG4Bt3um2HU1hNQG8i+bCHhGV2RcJGwPiI4yJBMz1EUkGcy1av8541wp/lRtmbueaimZnL0DF0+9DhmnkQ==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/share-target-picker@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/share-target-picker/-/share-target-picker-2.31.2.tgz#a6f4d71a0b513463128319c148d0f39359ec682c"
-  integrity sha512-0jthGYNXpPoBTCi2//yGcQwIsTB5nLIAOS70hSsEF0KaKZ8WoNYPr54MkaxEfAOau2nT6lluL8yGQB4NZRKBTA==
+"@liff/share-target-picker@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/share-target-picker/-/share-target-picker-2.32.0.tgz#cf2ea714f44222d6bf6c68438883039244acce79"
+  integrity sha512-6psqEeC5Ji0J9AaJnvUTwlpSFusYUZQs1mEgduQjk24eFo9/LLlm15z6MY4U4y8NhRC4OJWLK8f7rGdCRRs9/Q==
   dependencies:
-    "@liff/analytics" "2.31.2"
-    "@liff/consts" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-logged-in" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/send-messages" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
-    "@liff/window-postmessage" "2.31.2"
+    "@liff/analytics" "2.32.0"
+    "@liff/consts" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-logged-in" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/send-messages" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
+    "@liff/window-postmessage" "2.32.0"
 
-"@liff/store@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/store/-/store-2.31.2.tgz#103d8c4f852feed60e066adf31c48fafeb22d531"
-  integrity sha512-FX4iIRca0tcTHwP0+BHZde3YdjA+s/j77T/06a3ZSUlk50nLJoxH1oSiO3KHoKcOtZpAmQ7oc+++tjPLbyJTxg==
+"@liff/store@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/store/-/store-2.32.0.tgz#7bebeebe4255643211f72c52db85d1e3356f9cee"
+  integrity sha512-zGcEbgZbqfAHlB4j2x3s87KYRbF3DynbnjEoF3KBsZd6K6XXAgX87rnwts2UgYmF+60M7I1wQetDz3dRd2ChoA==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/types" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/types" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/sub-window@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/sub-window/-/sub-window-2.31.2.tgz#295bb3d803bf59ea409499f003e2c23470fad0dc"
-  integrity sha512-Ru23jMqfK+D0uuII6gGlsEWjbAzzYHLuac1qfgn354PTXIdPNdTIpVKg1vWbPCwebCs0zYir5Wfl3zXgNu69IQ==
+"@liff/sub-window@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/sub-window/-/sub-window-2.32.0.tgz#e03a211e835c8936ff97d85c00c270f7e6335ad3"
+  integrity sha512-aieaRAWQRQV/WkQkezhgJqUPv7OXne2u0meKLvXjQw7O8S82uc/mu84M6D0HUEpqPxJY4inKiYTZ3pbZVUubkg==
   dependencies:
-    "@liff/close-window" "2.31.2"
-    "@liff/consts" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/message-bus" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/close-window" "2.32.0"
+    "@liff/consts" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/message-bus" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/types@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/types/-/types-2.31.2.tgz#aa8aef9de414e2b5bb879eda2724c7b0ed0eafbc"
-  integrity sha512-u+P/d/+FIL6hBN/qBFlADT80ZAyA5GsoKS8VAjbpyAvMI3Alib0rilhQqvKoOS7pkDVLCUKnsUha8DBbFvFKFQ==
+"@liff/types@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/types/-/types-2.32.0.tgz#4047d847205b6bd3745beb8f6330690c4278692c"
+  integrity sha512-R9n2Sy0+6kdPNReUm62p0RDzWujWsmN1s+sGww7SIxCk0y+/CnAXMpdVOY/qncylrb/XqNW/4V2WOPqkrNf7bg==
 
-"@liff/use@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/use/-/use-2.31.2.tgz#afffa5589d494d4010d0b9d6baf43be97897bbb2"
-  integrity sha512-QeekBWd1pF0pP373qSL5r3tZAn/J0DU307yZcyl2pfTBXDYaSrKcyMLjWuABJM3oirLQG2RyGKoFL0jGYwaGAQ==
+"@liff/use@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/use/-/use-2.32.0.tgz#d2d9860c85f63a4bd64bf1e44c6e3c36bbf87b1a"
+  integrity sha512-1QFC/OuNS8zcxsK9HzjQPRcOv2Uxr71vncLpfTKv87TWCMx+qKml68usnmqEuXsNUt/a/UUfFfrnerjkyrD9pA==
   dependencies:
-    "@liff/hooks" "2.31.2"
-    "@liff/logger" "2.31.2"
+    "@liff/hooks" "2.32.0"
+    "@liff/logger" "2.32.0"
 
-"@liff/util@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/util/-/util-2.31.2.tgz#84241242e2fb0e547a0fabb8372efadb82825134"
-  integrity sha512-eNLctLrNCcbgnk8IAfzM6eLudAE56wxO5mWUYoIX6P9CSsUtQj+yVLULOKGYzp9CA5Nt96Gziu4hxJol4z4X+A==
+"@liff/util@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/util/-/util-2.32.0.tgz#5065bc546df0295c7377cbb5b07ecffd926f802c"
+  integrity sha512-uX4CxoFx0mR4krwFJcrLgDk4lUnXV7PL04AfLjBA+9x0BeFkfwCoDXb9l7oC5PAzcruA1xnzBcIZzSc04MaW5Q==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/logger" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/logger" "2.32.0"
 
-"@liff/verify-id-token@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/verify-id-token/-/verify-id-token-2.31.2.tgz#39c0bee64e09a189b736a30747a1de54fef44fd7"
-  integrity sha512-xO4ICl8wrVV1gPDt/k2TSgy4VQ89kjpd9PIHgCxpjPskPhkhwAP+vh+MG8RVAzG5ydrOFODYx3RMTpsHz8Rggg==
+"@liff/verify-id-token@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/verify-id-token/-/verify-id-token-2.32.0.tgz#5c351b46ab6c2c4c6df0c845fce70eb0bd8f820c"
+  integrity sha512-Yl5rqoJ2xaKuYBN/5L8fVaF+9dr8/FSt4rN/4ZH3draAj9/KsBMq+pxGqf90vnQEgSufaURVyemAwbe9G5Hi5A==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/util" "2.32.0"
 
-"@liff/window-postmessage@2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@liff/window-postmessage/-/window-postmessage-2.31.2.tgz#381a5479e006a2ba79ef27a6bb0ba79af8f00f34"
-  integrity sha512-dvqqS3LvQ+vClAfXUIVZFd+wn7waT/umJWxxje2FbpcjSsUvw7MYswKlQUiteZsgO+AGhnqXlCINwCsKD9CWaQ==
+"@liff/window-postmessage@2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@liff/window-postmessage/-/window-postmessage-2.32.0.tgz#ebf9ff27399a4b839dd684e5fe9aa2434540dd39"
+  integrity sha512-0tY8LLuKF18qY08T1EmHbGjgv3gR3M3fH1huc/3CSapRPAEnUHDdHc4kszzf2PHZOmkh9t7b1Gpun8wE1BO+3A==
   dependencies:
-    "@liff/consts" "2.31.2"
-    "@liff/logger" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/consts" "2.32.0"
+    "@liff/logger" "2.32.0"
+    "@liff/util" "2.32.0"
 
 "@line/bot-sdk@^10.0.0":
   version "10.7.0"
@@ -909,52 +909,52 @@
   optionalDependencies:
     axios "^1.7.4"
 
-"@line/liff@^2.31.2":
-  version "2.31.2"
-  resolved "https://registry.yarnpkg.com/@line/liff/-/liff-2.31.2.tgz#d1bd04c08383ae8551b2a8f9201d92372a0d20c2"
-  integrity sha512-U/+B8+2Jc/y9PGngnbWb/CyZZiWEg0yD0rqQ0UdEzqipWdJrxCe36ThTs0vZzIvt1YSs6fqXbJG71ZJJs8nEJA==
+"@line/liff@^2.32.0":
+  version "2.32.0"
+  resolved "https://registry.yarnpkg.com/@line/liff/-/liff-2.32.0.tgz#11ec7e89a9f07f9beea8f88bb1b20409699a9cfe"
+  integrity sha512-fMNXNCkSjmH+ZVvQmb9P8eoGcx8LH2uf76+kwVdxvTt4TnWlF3UffKzeSdxvIjXvSVTYZIqHvfsROrEtqAcmUQ==
   dependencies:
-    "@liff/activity" "2.31.2"
-    "@liff/analytics" "2.31.2"
-    "@liff/calendar" "2.31.2"
-    "@liff/close-window" "2.31.2"
-    "@liff/consts" "2.31.2"
-    "@liff/core" "2.31.2"
-    "@liff/create-shortcut-on-home-screen" "2.31.2"
-    "@liff/extensions" "2.31.2"
-    "@liff/get-app-language" "2.31.2"
-    "@liff/get-friendship" "2.31.2"
-    "@liff/get-language" "2.31.2"
-    "@liff/get-line-version" "2.31.2"
-    "@liff/get-origins" "2.31.2"
-    "@liff/get-os" "2.31.2"
-    "@liff/get-profile" "2.31.2"
-    "@liff/get-version" "2.31.2"
-    "@liff/hooks" "2.31.2"
-    "@liff/i18n" "2.31.2"
-    "@liff/iap" "2.31.2"
-    "@liff/init" "2.31.2"
-    "@liff/is-api-available" "2.31.2"
-    "@liff/is-in-client" "2.31.2"
-    "@liff/is-logged-in" "2.31.2"
-    "@liff/is-sub-window" "2.31.2"
-    "@liff/liff-types" "2.31.2"
-    "@liff/login" "2.31.2"
-    "@liff/logout" "2.31.2"
-    "@liff/native-bridge" "2.31.2"
-    "@liff/open-window" "2.31.2"
-    "@liff/permanent-link" "2.31.2"
-    "@liff/permission" "2.31.2"
-    "@liff/ready" "2.31.2"
-    "@liff/request-friendship" "2.31.2"
-    "@liff/scan-code-v2" "2.31.2"
-    "@liff/send-messages" "2.31.2"
-    "@liff/server-api" "2.31.2"
-    "@liff/share-target-picker" "2.31.2"
-    "@liff/store" "2.31.2"
-    "@liff/sub-window" "2.31.2"
-    "@liff/use" "2.31.2"
-    "@liff/util" "2.31.2"
+    "@liff/activity" "2.32.0"
+    "@liff/analytics" "2.32.0"
+    "@liff/calendar" "2.32.0"
+    "@liff/close-window" "2.32.0"
+    "@liff/consts" "2.32.0"
+    "@liff/core" "2.32.0"
+    "@liff/create-shortcut-on-home-screen" "2.32.0"
+    "@liff/extensions" "2.32.0"
+    "@liff/get-app-language" "2.32.0"
+    "@liff/get-friendship" "2.32.0"
+    "@liff/get-language" "2.32.0"
+    "@liff/get-line-version" "2.32.0"
+    "@liff/get-origins" "2.32.0"
+    "@liff/get-os" "2.32.0"
+    "@liff/get-profile" "2.32.0"
+    "@liff/get-version" "2.32.0"
+    "@liff/hooks" "2.32.0"
+    "@liff/i18n" "2.32.0"
+    "@liff/iap" "2.32.0"
+    "@liff/init" "2.32.0"
+    "@liff/is-api-available" "2.32.0"
+    "@liff/is-in-client" "2.32.0"
+    "@liff/is-logged-in" "2.32.0"
+    "@liff/is-sub-window" "2.32.0"
+    "@liff/liff-types" "2.32.0"
+    "@liff/login" "2.32.0"
+    "@liff/logout" "2.32.0"
+    "@liff/native-bridge" "2.32.0"
+    "@liff/open-window" "2.32.0"
+    "@liff/permanent-link" "2.32.0"
+    "@liff/permission" "2.32.0"
+    "@liff/ready" "2.32.0"
+    "@liff/request-friendship" "2.32.0"
+    "@liff/scan-code-v2" "2.32.0"
+    "@liff/send-messages" "2.32.0"
+    "@liff/server-api" "2.32.0"
+    "@liff/share-target-picker" "2.32.0"
+    "@liff/store" "2.32.0"
+    "@liff/sub-window" "2.32.0"
+    "@liff/use" "2.32.0"
+    "@liff/util" "2.32.0"
     tslib "^2.3.0"
     whatwg-fetch "^3.0.0"
 
