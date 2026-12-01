@@ -991,10 +991,10 @@
   dependencies:
     vue-component-type-helpers "^3.3.13"
 
-"@oruga-ui/theme-bulma@^0.10.1":
-  version "0.10.1"
-  resolved "https://registry.yarnpkg.com/@oruga-ui/theme-bulma/-/theme-bulma-0.10.1.tgz#54c52e6c5b68538c2e3d274b0b915434b6b24ea4"
-  integrity sha512-FRxPQYtdgk5c9ytrhBzTbEX1rO7k4vm373Vci3rI0KGMLsKNIdQlldrbrOBYe6AREwjqnYgeF/WuMeFXRXHIuw==
+"@oruga-ui/theme-bulma@^0.10.2":
+  version "0.10.2"
+  resolved "https://registry.yarnpkg.com/@oruga-ui/theme-bulma/-/theme-bulma-0.10.2.tgz#d89e99982d48280a700a2ccf2e5478317ceaefd1"
+  integrity sha512-NDhrkJ30G/4O9ohz/0dM5zwxsD4BrKZmadHKRKXj98GLVF/fsLAc+5dYOcLtNq4JCMKME+LilsohTPifyqCPVA==
   dependencies:
     bulma "1.0.4"
 
@@ -3148,7 +3148,7 @@ magic-string@^0.30.19, magic-string@^0.30.21:
   dependencies:
     "@jridgewell/sourcemap-codec" "^1.5.5"
 
-magic-string@^1.4.3, magic-string@^1.4.5:
+magic-string@^1.4.5:
   version "1.4.5"
   resolved "https://registry.yarnpkg.com/magic-string/-/magic-string-1.4.5.tgz#201c852d51eb0664d6f66cf7ab93b20b416e48d9"
   integrity sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==
